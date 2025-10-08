@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Home of Hearts — 3D Housing for Los Angeles</title>
+  <meta name="description" content="Home of Hearts: fast, affordable, sustainable 3D-printed homes & ADUs built for the needs of Los Angeles." />
+  <style>
+    :root{--accent:#ff6363;--muted:#6b7280;--bg:#0f172a;font-family:Inter,system-ui,Segoe UI,Arial,sans-serif}
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,#07102a 0%,#071a2f 100%);color:#e6eef8;line-height:1.45}
+    .container{max-width:1100px;margin:0 auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{width:46px;height:46px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ff9a9a);display:flex;align-items:center;justify-content:center;font-weight:700;color:#111}
+    nav a{color:inherit;text-decoration:none;margin-left:18px;font-weight:600}
+    .hero{display:grid;grid-template-columns:1fr 420px;gap:32px;align-items:center;margin-top:40px}
+    .hero h1{font-size:40px;margin:0 0 12px}
+    .hero p{color:var(--muted);margin:0 0 18px}
+    .cta{background:var(--accent);color:#111;padding:12px 18px;border-radius:10px;font-weight:700;border:none;cursor:pointer}
+    .card{background:rgba(255,255,255,0.03);padding:20px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.6)}
+    .features{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:26px}
+    .feature{padding:16px;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent)}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:26px}
+    footer{margin-top:48px;padding:28px 0;color:var(--muted)}
+    ul{padding-left:18px}
+    .kpi-row{display:flex;gap:20px;margin-top:18px}
+    .kpi{background:rgba(255,255,255,0.02);padding:12px 14px;border-radius:8px;text-align:center}
+    @media (max-width:900px){.hero{grid-template-columns:1fr;}.features{grid-template-columns:1fr 1fr}.projects{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">H♥</div>
+        <div>
+          <div style="font-weight:800">Home of Hearts</div>
+          <div style="font-size:12px;color:var(--muted)">3D-printed homes & ADUs for Los Angeles</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#solutions">Solutions</a>
+        <a href="#projects">Projects</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div>
+        <h1>Fast, affordable, and resilient 3D-printed homes for Los Angeles</h1>
+        <p>Home of Hearts builds sustainable single-family homes and ADUs using 3D-print technology to lower costs, shorten timelines, and increase housing supply across L.A. — with design, permitting support, and seismic-safe engineering.</p>
+        <div style="display:flex;gap:12px;align-items:center">
+          <button class="cta" onclick="alert('When we actually get started, THEN you can!')">Get started</button>
+          <a href="#projects" style="color:var(--muted);text-decoration:none;font-weight:700">See projects →</a>
+        </div>
+
+        <div class="kpi-row">
+          <div class="kpi"><div style="font-size:18px;font-weight:800">60%+</div><div style="font-size:12px;color:var(--muted)">Faster build time</div></div>
+          <div class="kpi"><div style="font-size:18px;font-weight:800">30%+</div><div style="font-size:12px;color:var(--muted)">Cost savings vs. convention</div></div>
+          <div class="kpi"><div style="font-size:18px;font-weight:800">Net‑zero ready</div><div style="font-size:12px;color:var(--muted)">Sustainable materials & insulation</div></div>
+        </div>
+      </div>
+
+      <div class="card" aria-hidden="false">
+        <h3 style="margin-top:0">Why Los Angeles needs Home of Hearts</h3>
+        <ul>
+          <li>Severe housing shortage, high rents, and long permitting timelines.</li>
+          <li>High labor & construction costs that price people out of homes.</li>
+          <li>Underused lots and garage spaces that could hold ADUs.</li>
+          <li>Urgent need for sustainable, low-carbon construction.</li>
+        </ul>
+        <p style="color:var(--muted);font-size:13px;margin-top:12px">We work with local councils, neighborhood groups, and engineers to deliver homes that meet city codes and community needs.</p>
+      </div>
+    </section>
+
+    <section id="solutions" style="margin-top:48px">
+      <h2>How 3D housing solves L.A.'s problems</h2>
+      <div class="features">
+        <div class="feature">
+          <h4>Speed of construction</h4>
+          <p style="color:var(--muted)">Large wall sections are printed rapidly on-site or off-site — reducing schedule risk and moving families in months, not years.</p>
+        </div>
+        <div class="feature">
+          <h4>Lower costs</h4>
+          <p style="color:var(--muted)">Less labor and waste means savings that make homes and ADUs more affordable for middle-income Angelenos.</p>
+        </div>
+        <div class="feature">
+          <h4>Sustainability</h4>
+          <p style="color:var(--muted)">Materials are optimized to lower embodied carbon; integrated insulation and design deliver energy savings every year.</p>
+        </div>
+        <div class="feature">
+          <h4>Seismic resilience</h4>
+          <p style="color:var(--muted)">Engineered reinforcement, proper foundations, and performance testing make 3D-printed homes seismically safe when designed to code.</p>
+        </div>
+        <div class="feature">
+          <h4>ADU & infill opportunities</h4>
+          <p style="color:var(--muted)">We specialize in accessory dwelling units (ADUs) — turning underused yards and garages into safe, beautiful rental units or caregiver suites.</p>
+        </div>
+        <div class="feature">
+          <h4>Permitting & community process</h4>
+          <p style="color:var(--muted)">We provide permit-ready plans and community outreach templates to make approvals smoother with local planning departments and neighbors.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" style="margin-top:40px">
+      <h2>Sample projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h4>Echo Park ADU — 420 sq ft</h4>
+          <p style="color:var(--muted)">Converted a backyard into a modern studio ADU in 8 weeks including permits. On-site printing reduced neighbor disruption and noise.</p>
+        </div>
+        <div class="card">
+          <h4>Infill Cottage — South L.A.</h4>
+          <p style="color:var(--muted)">A 3-bedroom cottage built on a vacant lot with net-zero-ready systems and a landscaped stormwater plan.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="how-it-works" style="margin-top:40px">
+      <h2>Process — from inquiry to move-in</h2>
+      <ol style="color:var(--muted)">
+        <li>Site assessment & feasibility — we check zoning, setbacks, and utilities.</li>
+        <li>Design & permit package — we create permit-ready drawings and handle city submissions.</li>
+        <li>Printing & assembly — walls printed and cured; MEP (mechanical/electrical/plumbing) and finishes installed.</li>
+        <li>Inspection & handover — final inspections, energy testing, and move-in support.</li>
+      </ol>
+    </section>
+
+    <section id="faq" style="margin-top:40px">
+      <h2>Frequently asked questions</h2>
+      <div class="card">
+        <h4>Are 3D-printed homes safe in earthquakes?</h4>
+        <p style="color:var(--muted)">Yes when engineered correctly. We pair printed structures with proven reinforcement, foundations, and testing to meet California building codes.</p>
+        <h4>Are they made of plastic?</h4>
+        <p style="color:var(--muted)">No — most 3D housing uses cementitious or specially formulated concrete-like mixes, often blended with recycled materials and engineered insulation.</p>
+        <h4>How long does a project take?</h4>
+        <p style="color:var(--muted)">Printing the walls is fast (days to weeks), but total project time includes permitting, foundations, and finishes. Typical ADUs finish in 8–16 weeks depending on site and permits.</p>
+      </div>
+    </section>
+
+    <section id="contact" style="margin-top:40px">
+      <h2>Contact & next steps</h2>
+      <div style="display:flex;gap:16px;flex-wrap:wrap">
+        <form class="card" style="flex:1;min-width:260px" onsubmit="event.preventDefault();alert('Request submitted — in a real site this would POST to your server')">
+          <label style="display:block;font-weight:700">Name</label>
+          <input required style="width:100%;padding:8px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit">
+          <label style="display:block;font-weight:700">Email</label>
+          <input required type="email" style="width:100%;padding:8px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit">
+          <label style="display:block;font-weight:700">Project address or neighborhood</label>
+          <input style="width:100%;padding:8px;margin:8px 0;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:inherit">
+          <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:10px">
+            <button class="cta" type="submit">Request a consult</button>
+          </div>
+        </form>
+
+        <div class="card" style="flex:1;min-width:260px">
+          <h4>Offices</h4>
+          <p style="color:var(--muted)">Los Angeles, CA — Serving all neighborhoods with a focus on ADUs, infill, and community projects.</p>
+          <h4>Phone</h4>
+          <p style="color:var(--muted)">(323) 555-0123</p>
+          <h4>Email</h4>
+          <p style="color:var(--muted)">contact@homeofhearts.example</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>© <strong>Home of Hearts</strong> — Built for Los Angeles</div>
+        <div style="color:var(--muted)">Made with care • Designed for community impact</div>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
